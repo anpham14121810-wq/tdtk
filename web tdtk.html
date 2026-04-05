@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Reflection Slides</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#0f172a;
+      color:white;
+      overflow:hidden;
+    }
+
+    .slide{
+      width:100vw;
+      height:100vh;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:absolute;
+      top:0;
+      left:100%;
+      transition:0.6s;
+      padding:60px;
+    }
+
+    .slide.active{left:0}
+
+    .left{
+      width:50%;
+    }
+
+    .right{
+      width:50%;
+      display:flex;
+      justify-content:center;
+    }
+
+   .right img{
+  width:100%;
+  max-height:400px;
+  object-fit:contain;
+}
+
+    .right img:hover{
+      transform:scale(1.05);
+    }
+
+    h1{
+      font-size:42px;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:18px;
+      line-height:1.7;
+      margin-bottom:10px;
+    }
+
+    .controls{
+      position:fixed;
+      bottom:20px;
+      left:50%;
+      transform:translateX(-50%);
+    }
+
+    button{
+      padding:10px 20px;
+      margin:5px;
+      border:none;
+      border-radius:10px;
+      background:#6366f1;
+      color:white;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<div class="slide active">
+  <div class="left">
+    <h1>📘 Báo Cáo Phản Tư</h1>
+    <p>Tư duy thiết kế & Đổi mới sáng tạo</p>
+    <p>Phạm Văn Thái An - MSSV: 2511115010</p>
+    <p>Giảng viên : Lý Ngọc Yến Nhi</p>
+  </div>
+  <div class="right">
+    <img src="https://i.ibb.co/Xx7L8JdK/tu-duy-thiet-ke-ba21eb2c-aeec-4ec7-9c47-7dac20fe0fb8.jpg" alt="tu-duy-thiet-ke-ba21eb2c-aeec-4ec7-9c47-7dac20fe0fb8" >
+  </div>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide">
+  <div class="left">
+    <h1>1. Cảm nhận về môn học</h1>
+    <p>Khi bước chân vào lớp ngày đầu tiên, em đã nghĩ Tư duy thiết kế và đổi mới sáng tạo sẽ là một môn học khô khan, đè nặng về lý thuyết.</p>
+    <p>Tuy nhiên, sau một thời gian học tập và trải nghiệm em nhận ra rằng đây không chỉ là một môn học lý thuyết mà còn là một hành trình thay đổi mindset của bản thân. Qua từng chương là từng giai đoạn để bản thân cảm nhận sâu sắc hơn về vấn đề từ đó hình thành tư duy tìm kiếm giải pháp dựa trên việc thấu cảm người khác.</p>
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+  </div>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide">
+  <div class="left">
+    <h1>1. Cảm nhận về môn học</h1>
+    <p> Môn học là một hành trình dài đi từ bước thấu hiểu nhu cầu của người dùng bằng cách tiếp cận và tìm hiểu nỗi đau cho tới việc xây dựng mô hình giải pháp và kiểm thử. Trong đó, em đặc biệt ấn tượng với giai đoạn "thấu cảm", đây là chương học đã thay đổi hoàn toàn mindset bản thân. Em nhận ra rằng "bạn không thể giải quyết một vấn đề nếu không hiểu rõ người gặp phải nó", với việc đi phỏng vấn trực tiếp người dùng, em có thể thấu hiểu được những "nỗi đau" và nhu cầu tiềm ẩn của họ.</p>
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40">
+  </div>
+</div>
+
+<!-- Slide 4 -->
+<div class="slide">
+  <div class="left">
+    <h1>2. Bài học rút ra</h1>
+    <p>Bài học lớn nhất chính là sự chuyển dịch từ việc "tôi nghĩ người dùng cần cái này" sang "tôi biết người dùng đang gặp khó khăn này". Giai đoạn "thấu cảm" dạy em cách gạt bỏ cái tôi và những định kiến cá nhân để thực sự lắng nghe và quan sát. Một giải pháp thông minh đến đâu cũng vô nghĩa nếu nó không giải quyết đúng "nỗi đau" thực tế của con người.</p>
+    
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+  </div>
+</div>
+
+<!-- Slide 5 -->
+<div class="slide">
+  <div class="left">
+    <h1>2. Bài học rút ra</h1>
+    <p>Tư duy Làm mẫu thử (Prototype) và Kiểm thử (Test) giúp chúng ta giảm bớt nỗi sợ sai. Thay vì dành hàng tháng trời để hoàn thiện một dự án rồi mới tung ra, Design Thinking khuyến khích làm những mẫu thử đơn giản, rẻ tiền để lấy phản hồi ngay lập tức.</p>
+    <p>Thất bại trong giai đoạn mẫu thử là một "món hời" vì nó giúp chúng ta tránh được những tổn thất khổng lồ về sau và cho phép chúng ta xoay chuyển hướng đi kịp thời.</p>
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+  </div>
+</div>
+
+<!-- Slide 6 -->
+<div class="slide">
+  <div class="left">
+    <h1>2. Bài học rút ra</h1>
+    <p>Khi làm việc nhóm, các thành viên sẽ đóng vai trò là "người phản biện" lẫn nhau. Một quan sát mà em cho là quan trọng có thể được đồng đội chỉ ra đó chỉ là suy nghĩ áp đặt. Chính sự đa dạng này giúp nhóm nhìn thấy bức tranh toàn cảnh và chân thực hơn về người dùng. Bên cạnh đó, quá trình làm việc nhóm cùng nhau cũng giúp em nhận ra những thiếu xót của bản thân, là cơ sở để ngày càng phát triển.</p>
+    
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+  </div>
+</div>
+
+<!-- Slide 7 -->
+<div class="slide">
+  <div class="left">
+    <h1>3. Ứng dụng trong tương lai</h1>
+    <p>Ngành học Kinh tế Đối ngoại là ngành học sẽ cần tiếp xúc rất nhiều người, chính vì thế môn học này đã trang bị cho em những kiến thức quan trọng để dễ dàng lắng nghe, thấu hiểu từ đó có những quyết định sáng suốt trong chặng đường học tập cũng như sự nghiệp sau này.</p>
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+  </div>
+</div>
+
+<!-- Slide 8 -->
+<div class="slide">
+  <div class="left">
+    <h1>3. Ứng dụng trong tương lai</h1>
+    <p>Ngoài ra, chính cuộc đời của bản thân cũng là một "sản phẩm" cần được thiết kế và kiểm thử liên tục. Em sẽ coi mỗi lựa chọn nghề nghiệp hay sở thích mới là một Prototype. Thay vì sợ chọn sai ngành, sai nghề, em sẽ thực hiện những "thử nghiệm nhỏ" (ví dụ: làm thực tập sinh, học một khóa ngắn hạn) để kiểm chứng mức độ phù hợp.
+Tư duy này sẽ giúp bản thân giảm bớt áp lực phải "đúng ngay từ đầu", từ đó sống một cuộc đời linh hoạt, thích nghi tốt và luôn tìm thấy niềm vui trong sự thay đổi.</p>
+  </div>
+  <div class="right">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+  </div>
+</div>
+
+<!-- Slide 9 -->
+<div class="slide">
+  <div class="left">
+    <h1>✨ Lời kết</h1>
+    <p>Lời cuối cùng, em xin cảm ơn cô vì một môn học vô cùng ý nghĩa nhưng cũng không kém phần thú vị. Mỗi trải nghiệm có được từ môn học là một bài học giúp bản thân vững vàng hơn trên con đường của chính mình.</p>
+  </div>
+  <div class="right">
+    <img src="https://i.ibb.co/QSV61Rs/z7694832749710-79f61d61b696f826044c82b1cb67cf70.jpg" alt="z7694832749710-79f61d61b696f826044c82b1cb67cf70" border="0"></a>
+  </div>
+</div>
+
+<!-- Controls -->
+<div class="controls">
+  <button onclick="prevSlide()">⬅</button>
+  <button onclick="nextSlide()">➡</button>
+</div>
+
+<script>
+let current=0;
+const slides=document.querySelectorAll('.slide');
+
+function showSlide(index){
+  slides.forEach(s=>s.classList.remove('active'));
+  slides[index].classList.add('active');
+}
+
+function nextSlide(){
+  current=(current+1)%slides.length;
+  showSlide(current);
+}
+
+function prevSlide(){
+  current=(current-1+slides.length)%slides.length;
+  showSlide(current);
+}
+</script>
+
+</body>
+</html>
